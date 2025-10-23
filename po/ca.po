@@ -1,0 +1,180 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2017-08-05 15:06+0200\n"
+"PO-Revision-Date: 2025-10-23 10:50+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+#: ../data/lx-control-center.desktop.in.h:1
+msgid "LX Control Center"
+msgstr "Centre de control d'LX"
+
+#: ../data/lx-control-center.desktop.in.h:2
+msgid "Manage your settings in one place"
+msgstr "Gestioneu la configuració en un sol lloc."
+
+#: ../data/lx-control-center.desktop.in.h:3
+msgid "System;Settings;"
+msgstr "Sistema;Paràmetres;Configuració"
+
+#: ../LXControlCenter/base.py:104
+msgid "DesktopSettings"
+msgstr "Paràmetres de l'escriptori"
+
+#: ../LXControlCenter/base.py:105
+msgid "HardwareSettings"
+msgstr "Paràmetres del maquinari"
+
+#: ../LXControlCenter/base.py:106
+msgid "Printing"
+msgstr "Impressió"
+
+#: ../LXControlCenter/base.py:107
+msgid "System"
+msgstr "Sistema"
+
+#: ../LXControlCenter/base.py:108
+msgid "FileManager"
+msgstr "Gestor de fitxers"
+
+#: ../LXControlCenter/base.py:109
+msgid "Monitor"
+msgstr "Monitor"
+
+#: ../LXControlCenter/base.py:110
+msgid "Security"
+msgstr "Seguretat"
+
+#: ../LXControlCenter/base.py:111
+msgid "Accessibility"
+msgstr "Accessibilitat"
+
+#: ../LXControlCenter/base.py:127
+msgid "LX-Control-Center"
+msgstr "Centre de control d'LX"
+
+#. Menu items labels & tooltips
+#. TODO Find something useful to display
+#: ../LXControlCenter/base.py:172 ../LXControlCenter/base.py:176
+msgid "Icons"
+msgstr "Icones"
+
+#: ../LXControlCenter/base.py:173 ../LXControlCenter/base.py:177
+msgid "Preferences"
+msgstr "Preferències"
+
+#: ../LXControlCenter/base.py:174 ../LXControlCenter/base.py:178
+msgid "Edit"
+msgstr "Edita"
+
+#. Pref Mode labels
+#: ../LXControlCenter/base.py:181
+msgid "Configuration"
+msgstr "Configuració"
+
+#: ../LXControlCenter/base.py:182
+msgid "Activate module support"
+msgstr "Activa el suport del mòdul"
+
+#: ../LXControlCenter/base.py:183
+msgid "Activate applications support"
+msgstr "Activa el suport d'aplicacions"
+
+#: ../LXControlCenter/base.py:184
+msgid "Show category Other"
+msgstr "Mostra la categoria Altres"
+
+#: ../LXControlCenter/base.py:185
+msgid "Enable experimental modules"
+msgstr "Habilita els mòduls experimentals"
+
+#: ../LXControlCenter/base.py:186
+msgid "Icon size for the view"
+msgstr "Mida de la icona per a la vista"
+
+#: ../LXControlCenter/base.py:386
+msgid "Current environment in NotShow field"
+msgstr "Entorn actual al camp NoMostris"
+
+#: ../LXControlCenter/base.py:394
+msgid "Current environment not in OnlyShow field"
+msgstr "L'entorn actual no és al camp NomésMostra"
+
+#: ../LXControlCenter/base.py:403
+msgid "Excecutable in TryExec doesn't exist"
+msgstr "L'executable a TryExec no existeix.."
+
+#: ../LXControlCenter/base.py:411
+msgid "Excecutable path doesn't exist"
+msgstr "El camí executable no existeix."
+
+#: ../LXControlCenter/base.py:419
+msgid "Blacklisted (absolute path)"
+msgstr "A la llista negra (camí absolut)"
+
+#: ../LXControlCenter/base.py:424
+msgid "Blacklisted (desktop file name)"
+msgstr "A la llista negra (nom del fitxer d'escriptori)"
+
+#: ../LXControlCenter/base.py:432
+msgid "Whitelisted (absolute path)"
+msgstr "A la llista blanca (camí absolut)"
+
+#: ../LXControlCenter/base.py:437
+msgid "Whitelisted (desktop file name)"
+msgstr "A la llista blanca (nom del fitxer d'escriptori)"
+
+#: ../LXControlCenter/base.py:445
+msgid "Category Other deactivated"
+msgstr "Categoria Altres desactivada"
+
+#: ../LXControlCenter/base.py:465
+msgid "Replaced by an active module"
+msgstr "Substituït per un mòdul actiu"
+
+#: ../LXControlCenter/base.py:469
+msgid "Module support deactivated"
+msgstr "Suport del mòdul desactivat"
+
+#: ../LXControlCenter/base.py:478
+msgid "Module is not compatible with current toolkit"
+msgstr "El mòdul no és compatible amb el conjunt d'eines actual."
+
+#: ../LXControlCenter/base.py:485
+msgid "Experimental module, with support enabled"
+msgstr "Mòdul experimental, amb suport habilitat"
+
+#: ../LXControlCenter/base.py:489
+msgid "Experimental module, but the support is not enabled"
+msgstr "Mòdul experimental, però el suport no està habilitat"
+
+#: ../LXControlCenter/item.py:130
+msgid "Other"
+msgstr "Altres"
+
+#: ../LXControlCenter/runner.py:67
+#, python-format
+msgid "%s desktop environment unknown or not supported. Default to GTK3"
+msgstr "Entorn d'escriptori %s desconegut o no compatible. Per defecte, GTK3."
+
+#: ../LXControlCenter/runner.py:81
+#, python-format
+msgid ""
+"%s desktop environment not supported, please report it as a bug. Default to "
+"GTK3"
+msgstr ""
+"L'entorn d'escriptori %s no és compatible, informeu-ne com a error. Per "
+"defecte, GTK3."
